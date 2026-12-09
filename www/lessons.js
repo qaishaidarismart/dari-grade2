@@ -1,6 +1,6 @@
-// دری صنف دوم — وزارت معارف، چاپ ۱۳۹۸
+// کتاب دری عرفان (دری صنف دوم) — وزارت معارف، چاپ ۱۳۹۸
 // متن کتاب، بدون تغییر؛ صدا: piper fa_IR-magnoliasis-medium (زنانه)
-const BOOK_META = {"book": "دری صنف دوم", "publisher": "وزارت معارف", "print_year": "۱۳۹۸", "pdf_pages": 130, "lesson_count": 56, "voice": "piper fa_IR-magnoliasis-medium (female)", "length_scale": 1.2};
+const BOOK_META = {"book": "کتاب دری عرفان", "publisher": "وزارت معارف", "print_year": "۱۳۹۸", "pdf_pages": 130, "lesson_count": 56, "voice": "piper fa_IR-magnoliasis-medium (female)", "length_scale": 1.2};
 const LESSONS = [
  {
   "number": 1,
