@@ -1,0 +1,6 @@
+/* Vazirmatn (Arabic subset) bundled locally for offline use.
+   Google serves one variable file for all weights; the browser
+   synthesizes bold weights from it. System fonts are the fallback. */
+@font-face { font-family: 'Vazirmatn'; font-style: normal; font-weight: 400; font-display: swap; src: url('vazirmatn-400.woff2') format('woff2'); }
+@font-face { font-family: 'Vazirmatn'; font-style: normal; font-weight: 700; font-display: swap; src: url('vazirmatn-400.woff2') format('woff2'); }
+@font-face { font-family: 'Vazirmatn'; font-style: normal; font-weight: 800; font-display: swap; src: url('vazirmatn-400.woff2') format('woff2'); }
