@@ -1,7 +1,7 @@
 {
   "name": "dari-grade2",
-  "version": "1.0.1",
-  "description": "Dari Grade 2 textbook reader with audio - 56 lessons, offline, free",
+  "version": "2.0.0",
+  "description": "Dari Grade 2 textbook reader with audio - 56 lessons, page-flip book, follow-along highlight, quiz, offline, free",
   "main": "index.js",
   "scripts": {
     "build": "cordova build android",

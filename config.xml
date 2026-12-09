@@ -2,8 +2,8 @@
 
 <widget
   id="com.qh.dari2"
-  version="1.0.1"
-  android-versionCode="10001"
+  version="2.0.0"
+  android-versionCode="20000"
 
   xmlns="http://www.w3.org/ns/widgets"
   xmlns:cdv="http://cordova.apache.org/ns/1.0"
@@ -12,7 +12,8 @@
   <name>کتاب دری عرفان</name>
 
   <description>
-    کتاب دری عرفان — کتاب‌خوان صوتی دری صنف دوم، وزارت معارف؛ ۵۶ درس با صدا، آفلاین و رایگان
+    کتاب دری عرفان — کتاب‌خوان صوتی دری صنف دوم، وزارت معارف؛ ۵۶ درس با صدا،
+    تصویرهای کتاب، ورق‌زن، جملهٔ در حال خواندن، و آزمون کوتاه پایان هر درس؛ آفلاین و رایگان
   </description>
 
   <author email="qaishaidari.smart@gmail.com">
