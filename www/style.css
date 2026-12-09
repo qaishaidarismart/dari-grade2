@@ -1,0 +1,217 @@
+/* دری صنف دوم — warm, simple, child-friendly */
+* { box-sizing: border-box; }
+
+:root {
+  --green: #1b5e20;
+  --green-2: #2e7d32;
+  --green-soft: #e8f5e9;
+  --cream: #fff7e6;
+  --card: #ffffff;
+  --ink: #2d2a26;
+  --muted: #6d5d4f;
+  --orange: #ef6c00;
+  --orange-soft: #fff3e0;
+  --line: #e8dcc8;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: 'Vazirmatn', 'Noto Naskh Arabic', Tahoma, Arial, sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.9;
+}
+
+.app-header {
+  background: linear-gradient(135deg, var(--green), var(--green-2));
+  color: #fff;
+  padding: 18px 16px;
+  box-shadow: 0 2px 10px rgba(0,0,0,.18);
+}
+.header-inner {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.book-emoji { font-size: 44px; line-height: 1; }
+.app-header h1 { margin: 0; font-size: 30px; font-weight: 800; line-height: 1.4; }
+.subtitle { margin: 2px 0 0; font-size: 15px; opacity: .92; }
+
+main { max-width: 760px; margin: 0 auto; padding: 16px 14px 40px; }
+.view[hidden] { display: none; }
+
+.search-row { margin: 4px 0 10px; }
+#search {
+  width: 100%;
+  font: inherit;
+  font-size: 18px;
+  padding: 12px 16px;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+}
+#search:focus { outline: none; border-color: var(--green-2); }
+
+.resume-row { margin: 0 0 10px; }
+.btn {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 14px;
+  padding: 12px 18px;
+  font-size: 17px;
+  font-weight: 700;
+}
+.btn-resume { background: var(--orange); color: #fff; width: 100%; }
+.btn-back { background: #fff; border: 2px solid var(--line); color: var(--ink); }
+.btn-nav { background: var(--green-2); color: #fff; flex: 1; }
+.btn-nav:disabled { opacity: .4; cursor: default; }
+.btn-small { background: var(--orange-soft); color: var(--orange); padding: 8px 12px; font-size: 15px; }
+
+.list-hint { color: var(--muted); font-size: 16px; margin: 4px 2px 12px; }
+
+.lesson-list { display: grid; gap: 10px; }
+.lesson-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  text-align: right;
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 16px;
+  padding: 12px 14px;
+  font: inherit;
+  cursor: pointer;
+  color: var(--ink);
+}
+.lesson-item:hover, .lesson-item:focus-visible { border-color: var(--green-2); outline: none; }
+.lesson-item .num {
+  flex: 0 0 auto;
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  background: var(--green-soft);
+  color: var(--green);
+  font-size: 22px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+}
+.lesson-item .t { flex: 1; min-width: 0; }
+.lesson-item .t .title { font-size: 19px; font-weight: 700; line-height: 1.5; }
+.lesson-item .t .meta { font-size: 14px; color: var(--muted); }
+.badge {
+  display: inline-block;
+  font-size: 13px; font-weight: 700;
+  background: var(--orange-soft); color: var(--orange);
+  border-radius: 999px; padding: 1px 10px; margin-inline-start: 6px;
+}
+.badge.poem { background: #f3e5f5; color: #7b1fa2; }
+.badge.noaudio { background: #eceff1; color: #546e7a; }
+.lesson-item .chev { font-size: 26px; color: #b9a98f; }
+
+.section-title { font-size: 20px; margin: 26px 2px 10px; color: var(--green); }
+.app-footer {
+  margin-top: 28px; padding-top: 16px;
+  border-top: 2px solid var(--line);
+  color: var(--muted); font-size: 14px; text-align: center;
+}
+
+/* ---------- reader ---------- */
+.reader-top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; margin-bottom: 12px;
+}
+.progress { font-weight: 700; color: var(--green); font-size: 17px; }
+
+.lesson-card {
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 20px;
+  padding: 20px 18px;
+}
+.lesson-head { display: flex; gap: 14px; align-items: center; margin-bottom: 8px; }
+.lesson-num {
+  flex: 0 0 auto;
+  width: 58px; height: 58px; border-radius: 50%;
+  background: var(--green); color: #fff;
+  font-size: 24px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+}
+.lesson-head h2 { margin: 0; font-size: 26px; line-height: 1.4; }
+.reader-pages { margin: 0; color: var(--muted); font-size: 14px; }
+
+.goal-box, .questions-box {
+  border-radius: 14px; padding: 12px 14px; margin: 14px 0; font-size: 17px;
+}
+.goal-box { background: var(--green-soft); }
+.questions-box { background: var(--orange-soft); }
+.questions-box ul { margin: 6px 0 0; padding-inline-start: 22px; }
+
+.passage {
+  font-size: 22px;
+  line-height: 2.3;
+  margin: 18px 0 6px;
+  white-space: pre-wrap;
+}
+.passage.poem { text-align: center; font-size: 23px; }
+.author { color: var(--muted); text-align: left; font-size: 16px; margin: 4px 0 0; }
+.extra-note {
+  background: #eceff1; border-radius: 12px; padding: 10px 14px;
+  color: var(--muted); font-size: 16px; margin: 14px 0;
+}
+
+.alphabet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+  margin: 18px 0 6px;
+}
+.alpha-cell {
+  background: var(--green-soft);
+  border-radius: 14px;
+  padding: 10px 6px;
+  text-align: center;
+  font-size: 20px;
+  line-height: 1.6;
+}
+.alpha-cell b { display: block; font-size: 30px; color: var(--green); }
+
+.audio-box {
+  display: flex; align-items: center; gap: 12px;
+  background: var(--cream);
+  border: 2px solid var(--line);
+  border-radius: 16px;
+  padding: 12px;
+  margin-top: 20px;
+}
+.play-btn {
+  flex: 0 0 auto;
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  border: none;
+  background: var(--orange);
+  color: #fff;
+  font-size: 26px;
+  cursor: pointer;
+  line-height: 1;
+}
+.play-btn.playing { background: var(--green-2); }
+.audio-track { flex: 1; min-width: 0; }
+#seek { width: 100%; accent-color: var(--orange); height: 28px; }
+.audio-times {
+  display: flex; justify-content: space-between;
+  font-size: 14px; color: var(--muted);
+}
+.audio-error { color: #b71c1c; font-weight: 700; text-align: center; }
+
+.reader-nav { display: flex; gap: 10px; margin-top: 14px; }
+
+@media (max-width: 480px) {
+  .app-header h1 { font-size: 25px; }
+  .passage { font-size: 20px; }
+  .lesson-item .num { width: 46px; height: 46px; font-size: 19px; }
+}
