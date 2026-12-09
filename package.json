@@ -1,0 +1,21 @@
+{
+  "name": "dari-grade2",
+  "version": "1.0.0",
+  "description": "Dari Grade 2 textbook reader with audio - 56 lessons, offline, free",
+  "main": "index.js",
+  "scripts": {
+    "build": "cordova build android",
+    "android": "cordova build android"
+  },
+  "author": "Qais Haidari",
+  "license": "MIT",
+  "devDependencies": {
+    "cordova": "^13.0.0",
+    "cordova-android": "15.1.0"
+  },
+  "cordova": {
+    "platforms": [
+      "android"
+    ]
+  }
+}

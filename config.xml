@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<widget
+  id="com.qh.dari2"
+  version="1.0.0"
+  android-versionCode="10000"
+
+  xmlns="http://www.w3.org/ns/widgets"
+  xmlns:cdv="http://cordova.apache.org/ns/1.0"
+>
+
+  <name>دری صنف دوم</name>
+
+  <description>
+    کتاب‌خوان صوتی دری صنف دوم — وزارت معارف؛ ۵۶ درس با صدا، آفلاین و رایگان
+  </description>
+
+  <author email="qaishaidari.smart@gmail.com">
+    Qais Haidari
+  </author>
+
+  <content src="index.html" />
+
+  <!-- آیکن پیش‌فرض اپ -->
+  <icon src="res/icon.png" />
+
+  <access origin="*" />
+
+  <allow-navigation href="*" />
+
+
+  <preference
+    name="Orientation"
+    value="portrait"
+  />
+
+  <preference
+    name="Fullscreen"
+    value="false"
+  />
+
+  <preference
+    name="DisallowOverscroll"
+    value="true"
+  />
+
+  <preference
+    name="AndroidInsecureFileModeEnabled"
+    value="true"
+  />
+
+
+  <platform name="android">
+
+    <preference
+      name="android-minSdkVersion"
+      value="24"
+    />
+
+    <preference
+      name="android-targetSdkVersion"
+      value="36"
+    />
+
+    <preference
+      name="android-compileSdkVersion"
+      value="36"
+    />
+
+    <!-- آیکن‌های لانچر -->
+    <icon density="mdpi" src="res/icon/android/icon-mdpi.png" />
+    <icon density="hdpi" src="res/icon/android/icon-hdpi.png" />
+    <icon density="xhdpi" src="res/icon/android/icon-xhdpi.png" />
+    <icon density="xxhdpi" src="res/icon/android/icon-xxhdpi.png" />
+    <icon density="xxxhdpi" src="res/icon/android/icon-xxxhdpi.png" />
+    <icon density="mdpi" background="res/icon/android/background-mdpi.png" foreground="res/icon/android/foreground-mdpi.png" />
+    <icon density="hdpi" background="res/icon/android/background-hdpi.png" foreground="res/icon/android/foreground-hdpi.png" />
+    <icon density="xhdpi" background="res/icon/android/background-xhdpi.png" foreground="res/icon/android/foreground-xhdpi.png" />
+    <icon density="xxhdpi" background="res/icon/android/background-xxhdpi.png" foreground="res/icon/android/foreground-xxhdpi.png" />
+    <icon density="xxxhdpi" background="res/icon/android/background-xxxhdpi.png" foreground="res/icon/android/foreground-xxxhdpi.png" />
+
+  </platform>
+
+</widget>
