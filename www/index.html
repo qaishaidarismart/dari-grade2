@@ -11,17 +11,27 @@
 <body>
 <header class="app-header">
   <div class="header-inner">
-    <div class="book-emoji" aria-hidden="true">📖</div>
+    <img class="logo-img" src="logo.png" alt="لوگوی کتاب دری عرفان" width="56" height="56">
     <div>
       <h1>کتاب دری عرفان</h1>
-      <p class="subtitle">وزارت معارف — چاپ ۱۳۹۸ &nbsp;•&nbsp; بخوان و بیاموز</p>
+      <p class="subtitle">دری صنف دوم — وزارت معارف، چاپ ۱۳۹۸</p>
     </div>
   </div>
 </header>
 
 <main>
+  <!-- ============ جلد کتاب ============ -->
+  <section id="view-cover" class="view cover">
+    <img class="cover-logo" src="logo.png" alt="جلد کتاب دری عرفان" width="200" height="200">
+    <h2 class="cover-title">کتاب دری عرفان</h2>
+    <p class="cover-sub">دری صنف دوم — وزارت معارف، چاپ ۱۳۹۸</p>
+    <p class="cover-hint">۵۶ درس با صدا و تصویر، ورق‌زن و آزمون کوتاه<br>بخوان، گوش کن، یاد بگیر 🎧</p>
+    <button id="start-btn" class="btn btn-start">شروع خواندن</button>
+    <p class="cover-version" id="cover-version"></p>
+  </section>
+
   <!-- ============ فهرست درس‌ها ============ -->
-  <section id="view-list" class="view">
+  <section id="view-list" class="view" hidden>
     <div class="search-row">
       <input id="search" type="search" placeholder="جستجوی درس… (مثلاً: بهار، وطن)" aria-label="جستجوی درس">
     </div>
@@ -36,50 +46,46 @@
 
     <footer class="app-footer">
       دری صنف دوم — وزارت معارف، چاپ ۱۳۹۸<br>
-      صدای خواندن: هوش مصنوعی (Piper، صدای زنانه) — رایگان، بدون انترنت، بدون ورود
+      صدای خواندن: هوش مصنوعی (Piper، صدای زنانه) — رایگان، بدون انترنت، بدون ورود<br>
+      <span id="app-version"></span>
     </footer>
   </section>
 
-  <!-- ============ خواندن درس ============ -->
+  <!-- ============ خواندن درس (کتاب ورق‌زن) ============ -->
   <section id="view-reader" class="view" hidden>
     <div class="reader-top">
       <button id="back-btn" class="btn btn-back">‹ برگشت به فهرست</button>
       <span id="progress" class="progress"></span>
     </div>
 
-    <article class="lesson-card">
-      <div class="lesson-head">
-        <span id="reader-num" class="lesson-num"></span>
-        <div>
-          <h2 id="reader-title"></h2>
-          <p id="reader-pages" class="reader-pages"></p>
-        </div>
+    <div class="lesson-head">
+      <span id="reader-num" class="lesson-num"></span>
+      <div>
+        <h2 id="reader-title"></h2>
+        <p id="reader-pages" class="reader-pages"></p>
       </div>
+    </div>
 
-      <div id="reader-goal" class="goal-box" hidden>
-        <strong>🎯 هدف درس:</strong> <span id="reader-goal-text"></span>
+    <div class="book" id="book">
+      <div class="book-page" id="book-page"></div>
+    </div>
+
+    <div class="page-controls">
+      <button id="prev-page-btn" class="btn btn-page">‹ ورق پیشین</button>
+      <span id="page-indicator" class="page-indicator"></span>
+      <button id="next-page-btn" class="btn btn-page">ورق بعدی ›</button>
+    </div>
+
+    <div id="audio-box" class="audio-box">
+      <button id="play-btn" class="play-btn" aria-label="پخش صدا">▶</button>
+      <div class="audio-track">
+        <input id="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="پیشرفت صدا">
+        <div class="audio-times"><span id="time-now">۰:۰۰</span><span id="time-total">۰:۰۰</span></div>
       </div>
-
-      <div id="reader-questions" class="questions-box" hidden>
-        <strong>💭 پیش از خواندن، فکر کن:</strong>
-        <ul id="reader-questions-list"></ul>
-      </div>
-
-      <div id="reader-passage" class="passage"></div>
-      <p id="reader-author" class="author" hidden></p>
-
-      <div id="reader-extra-note" class="extra-note" hidden></div>
-
-      <div id="audio-box" class="audio-box">
-        <button id="play-btn" class="play-btn" aria-label="پخش صدا">▶</button>
-        <div class="audio-track">
-          <input id="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="پیشرفت صدا">
-          <div class="audio-times"><span id="time-now">۰:۰۰</span><span id="time-total">۰:۰۰</span></div>
-        </div>
-        <button id="replay-btn" class="btn btn-small" aria-label="از سر بخوان">↻ از سر</button>
-      </div>
-      <p id="audio-error" class="audio-error" hidden>صدای این درس پیدا نشد.</p>
-    </article>
+      <button id="replay-btn" class="btn btn-small" aria-label="از سر بخوان">↻ از سر</button>
+    </div>
+    <p id="audio-error" class="audio-error" hidden>صدای این درس پیدا نشد.</p>
+    <p id="follow-hint" class="follow-hint">روی هر جمله بزن تا صدا از همان‌جا خوانده شود.</p>
 
     <div class="reader-nav">
       <button id="prev-btn" class="btn btn-nav">درس پیشین ‹</button>
@@ -90,6 +96,10 @@
 
 <audio id="audio" preload="metadata"></audio>
 <script src="lessons.js"></script>
+<script src="durations.js"></script>
+<script src="images.js"></script>
+<script src="quiz.js"></script>
+<script src="segments.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
